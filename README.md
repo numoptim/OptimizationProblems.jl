@@ -89,7 +89,7 @@ implemented in Julia (no dependency on the Fortran/C CUTEst infrastructure).
 
 ### Survival Analysis
 
-- [ ] Cox Proportional Hazards (partial log-likelihood)
+- [x] Cox Proportional Hazards (partial log-likelihood)
 
 ### Hierarchical Models
 

@@ -14,6 +14,7 @@ makedocs(
             "Optimization Interface" => "api/interface.md",
             "Genearlized Linear Models" => "api/glm.md",
             "Quasi-Likelihood Models" => "api/ql.md",
+            "Survival Analysis" => "api/survival.md",
         ]
     ]
 )
