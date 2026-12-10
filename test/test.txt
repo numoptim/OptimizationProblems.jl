@@ -36,3 +36,7 @@ glm/partition_functions/negative_binomial_partition.jl
 % Inverse Gaussian Response GLMs
 glm/partition_functions/inverse_gaussian_constructors.jl
 glm/partition_functions/inverse_gaussian_partition.jl
+%
+% Cox Proportional Hazards
+survival/cox_constructors.jl
+survival/cox_objective_info.jl
