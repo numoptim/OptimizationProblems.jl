@@ -9,6 +9,7 @@ makedocs(
             "Quick Start" => "manual/quick_start.md",
             "Generalized Linear Models" => "manual/glm.md",
             "Quasi-likelihood Models" => "manual/ql.md",
+            "Survival Analysis" => "manual/survival.md",
         ],
         "API" => [
             "Optimization Interface" => "api/interface.md",
